@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## HUMAIRA A (212226040190)
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
